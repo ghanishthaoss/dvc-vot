@@ -1,0 +1,8 @@
+{
+  "name": "Dang Valley College Assistant",
+  "description": "Interactive virtual assistant and academic information portal for Dang Valley Secondary School and Dang Valley College, Ghorahi-15, Dang, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
